@@ -1,0 +1,12 @@
+# 生成的输入 / 输出与私人文件，不提交
+简历内容输入.txt
+resume_avatar.png
+temp_smart_resume.html
+生成的完美单页简历.pdf
+*.pdf
+*.png
+*.jpg
+*.jpeg
+__pycache__/
+*.pyc
+.venv/
